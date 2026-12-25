@@ -1,1 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QuizMaster — Web Dev Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand">QuizMaster</div>
+      <div class="progress-text" id="progressText">Ready</div>
+    </header>
 
+    <section id="startScreen" class="card">
+      <p class="eyebrow">A quick brain workout</p>
+      <h1>A little smarter, every day.</h1>
+      <p class="muted">
+        Test your HTML, CSS, Git, and JavaScript basics one question at a time.
+        You'll get instant feedback and a full review at the end.
+      </p>
+      <button id="startBtn" class="btn btn-primary" type="button">Start quiz</button>
+    </section>
+
+    <section id="quizScreen" class="card hidden" aria-live="polite">
+      <div class="meta-row">
+        <span id="topicBadge" class="pill">HTML</span>
+        <span id="scoreLive" class="muted">Score: 0</span>
+      </div>
+      <h2 id="questionText">Question goes here</h2>
+      <div id="optionsList" class="options" role="group" aria-label="Answer choices"></div>
+      <div id="feedbackBox" class="feedback hidden"></div>
+      <div class="actions">
+        <button id="nextBtn" class="btn btn-primary hidden" type="button">Next question</button>
+      </div>
+    </section>
+
+    <section id="resultScreen" class="card hidden">
+      <p class="eyebrow">Your results</p>
+      <h2 id="resultHeadline">Nice work!</h2>
+      <div class="stats">
+        <div class="stat">
+          <strong id="finalScore">0/0</strong>
+          <span>Score</span>
+        </div>
+        <div class="stat">
+          <strong id="correctCount">0</strong>
+          <span>Correct</span>
+        </div>
+        <div class="stat">
+          <strong id="incorrectCount">0</strong>
+          <span>Incorrect</span>
+        </div>
+      </div>
+
+      <h3>Question review</h3>
+      <ul id="reviewList" class="review-list"></ul>
+
+      <button id="restartBtn" class="btn btn-primary" type="button">Try again</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
